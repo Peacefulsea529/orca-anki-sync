@@ -1,0 +1,15 @@
+{
+  "name": "orca-anki-sync",
+  "version": "1.0.0",
+  "description": "Sync Orca-Note blocks to Anki flashcards",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc"
+  },
+  "keywords": ["orca-note", "anki", "plugin"],
+  "author": "YourName",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^4.5.0"
+  }
+}
