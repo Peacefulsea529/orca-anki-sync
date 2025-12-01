@@ -17,34 +17,14 @@
 
 - **Anki** 已安装并正在运行
 - **AnkiConnect** 插件已安装（默认端口 8765）
-- **Orca-Note** 编辑器
-- **Node.js** 和 npm（用于编译）
 
 ## 快速开始
 
 ### 1. 安装插件
 
-```bash
-# 克隆仓库
-git clone https://github.com/YOUR_USERNAME/orca-anki-sync.git
+下载压缩包解压至虎鲸笔记插件目录
 
-# 进入项目目录
-cd orca-anki-sync
-
-# 安装依赖
-npm install
-
-# 编译 TypeScript
-npm run build
-
-# 编译后的文件在 dist/index.js
-```
-
-### 2. 在 Orca-Note 中加载插件
-
-将编译后的 `dist/index.js` 文件加载到 Orca-Note 插件系统中。
-
-### 3. 配置 AnkiConnect
+### 2. 配置 AnkiConnect
 
 确保 Anki 正在运行，并且 AnkiConnect 插件已正确安装。默认配置为：
 - AnkiConnect URL: `http://127.0.0.1:8765`
@@ -62,10 +42,10 @@ npm run build
 
 ### 指定牌组
 
-使用 `#deck:牌组名` 语法指定目标牌组：
+使用 `#deck:牌组名`（通过设置#card 属性添加） 语法指定目标牌组：
 
 ```markdown
-# 牛顿第一定律 #card #deck:物理学
+# 牛顿第一定律 #card 
 ```
 
 ### 卡片类型
@@ -102,6 +82,9 @@ npm run build
 - 9
 - 12
 ```
+#### 4. 判断题
+
+同选择题，选项改为对错即可
 
 ### 同步操作
 
