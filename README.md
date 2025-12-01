@@ -42,7 +42,8 @@
 
 ### 指定牌组
 
-使用 `#deck:牌组名`（通过设置#card 属性添加） 语法指定目标牌组：
+使用 `#deck:牌组名`（通过设置#card 属性添加） <img width="438" height="380" alt="image" src="https://github.com/user-attachments/assets/35cb9274-419f-4b91-a846-545ff8b45094" />
+语法指定目标牌组：
 
 ```markdown
 # 牛顿第一定律 #card 
